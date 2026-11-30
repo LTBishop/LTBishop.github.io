@@ -9,6 +9,16 @@ const articles = [
 		author: "L.T. Bishop",
 		thumb: "../assets/img/Articles/An-Introduction/Introduction-Doors.png"
 	}
+
+
+{
+		id: "Knowing What the Right Hand Does",
+		slug: "Knowing-What-the-Right-Hand-Does",
+		title: "Knowing What the Right Hand Does",
+		description: "This article examines and compares the Hand of Glory to the Hand of St. Teresa of Ávila.",
+		author: "L.T. Bishop",
+		thumb: "../assets/img/Articles/Knowing-What-the-Right-Hand-Does/Hand_of_Glory.jpg"
+	}
 ];
 
 function el(tag, attrs = {}, children = []) {
