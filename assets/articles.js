@@ -8,7 +8,7 @@ const articles = [
 		description: "This article should help introduce you to the Library as well as its purpose.",
 		author: "L.T. Bishop",
 		thumb: "../assets/img/Articles/An-Introduction/Introduction-Doors.png"
-	}
+	},
 
 
 {
